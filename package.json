@@ -1,0 +1,14 @@
+{
+  "name": "faq-whatsapp-bot-kit",
+  "version": "1.0.0",
+  "description": "Grounded FAQ chatbot for small-business websites and WhatsApp. Cloudflare Workers or Node 22.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build:kb": "node scripts/build-kb.mjs",
+    "dev": "node scripts/build-kb.mjs && node dev/server.mjs",
+    "test": "node scripts/build-kb.mjs && node --test tests/*.test.js",
+    "deploy": "wrangler deploy"
+  }
+}

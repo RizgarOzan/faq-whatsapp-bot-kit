@@ -1,0 +1,36 @@
+# Copy to .dev.vars for local runs. For production use `wrangler secret put NAME`. Never commit real values.
+
+# --- who you are ---
+BRAND="Cinder Hill"
+
+# --- the LLM (any OpenAI-compatible chat completions endpoint). Leave LLM_API_KEY empty = demo/mock mode. ---
+# OpenAI:      https://api.openai.com/v1
+# Groq:        https://api.groq.com/openai/v1
+# Gemini:      https://generativelanguage.googleapis.com/v1beta/openai
+# OpenRouter:  https://openrouter.ai/api/v1
+LLM_BASE_URL=https://api.openai.com/v1
+LLM_API_KEY=
+LLM_MODEL=gpt-4o-mini
+# LLM_JSON_MODE=1        # set if your provider supports response_format json_object (optional)
+
+# --- safety knobs (defaults shown) ---
+CONFIDENCE_MIN=0.5       # below this retrieval confidence the bot does NOT call the LLM and hands off
+SUPPORT_MIN=0.6          # share of answer words that must appear in the cited entry
+RATE_LIMIT_PER_MIN=20    # per IP (chat) and per sender (WhatsApp), per Worker instance
+DAILY_LLM_CAP=2000       # max LLM calls per UTC day per Worker instance
+ALLOWED_ORIGINS=https://www.yourshop.com,https://yourshop.com   # websites allowed to call /chat. Same-origin always works.
+# TRUST_PROXY=1          # only on Node behind your own proxy: read client IP from X-Forwarded-For
+# LOG_UNANSWERED=1       # off by default. Logs the TEXT of questions the bot could not answer (never IP / phone)
+
+# --- handoff: what customers see when the bot is not sure ---
+HANDOFF_WHATSAPP=12185550142              # digits with country code, or a full https://wa.me/... link
+HANDOFF_EMAIL=hello@yourshop.com
+HANDOFF_FORM_URL=https://www.yourshop.com/contact
+# HANDOFF_MESSAGE=...    # optional custom text (English)   HANDOFF_MESSAGE_TR=... (Turkish)
+
+# --- WhatsApp Cloud API (only if you use /whatsapp) ---
+WHATSAPP_VERIFY_TOKEN=pick-a-long-random-string
+WHATSAPP_APP_SECRET=      # Meta app dashboard > App settings > Basic > App secret
+WHATSAPP_TOKEN=           # permanent system-user access token
+WHATSAPP_PHONE_NUMBER_ID=
+# GRAPH_VERSION=v21.0     # change when Meta retires a version

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cinder Hill Coffee Roasters | Roasted Thursdays, Duluth (FAQ bot demo)</title>
+<meta name="description" content="Demo page for the FAQ + WhatsApp bot kit, dressed in a sample coffee roastery. Cinder Hill is a fictional brand.">
+<meta name="theme-color" content="#1F1512">
+<link rel="icon" href="assets/bean-logo.webp" type="image/webp">
+<link rel="preload" href="assets/fonts/bricolage-grotesque-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip mono"><span>Sample brand. Cinder Hill is fictional.</span><span>Demo of the FAQ bot kit: the button at the bottom right is the product.</span></div>
+<header class="top">
+  <a class="logo" href="#" aria-label="Cinder Hill Coffee Roasters, home"><img src="assets/bean-logo.webp" width="129" height="102" alt="">Cinder Hill</a>
+  <nav aria-label="Main"><ul><li><a href="#shelf">Coffees</a></li><li><a href="#subscribe">Subscribe</a></li><li><a href="#wholesale">Wholesale</a></li><li><a href="#visit">Visit</a></li></ul></nav>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <h1 id="h1"><span>Ten minutes</span><span>in a drum.</span><span>One loud crack.</span><span class="acc">Coffee.</span></h1>
+    <div class="side">
+      <img src="assets/bean-hero.webp" width="735" height="578" alt="A single roasted coffee bean, crease open">
+      <p class="lede">We roast 12&nbsp;kg at a time in Duluth, every Thursday, and post it on Friday.</p>
+    </div>
+  </section>
+
+  <section class="shelf" id="shelf" aria-labelledby="shelf-h">
+    <div class="row" style="border-top:0;padding-bottom:28px"><h2 id="shelf-h" style="grid-column:1/9">This week&rsquo;s roast</h2><p class="mono" style="grid-column:9/13;text-align:right;color:var(--muted)">Roasted Thursday</p></div>
+    <div class="row"><h3 class="n">Gathaithi AA</h3><p class="t">Blackcurrant, grapefruit, brown sugar. Kenya, washed. Barely past first crack so the acidity stays loud.</p><p class="m mono">Cinnamon</p><p class="p num">$22 / 12&nbsp;oz</p></div>
+    <div class="row"><h3 class="n">La Pradera</h3><p class="t">Panela, red apple, cocoa nib. Huila, Colombia. The one that is hard to hate.</p><p class="m mono">City</p><p class="p num">$18 / 12&nbsp;oz</p></div>
+    <div class="row"><h3 class="n">Night Shift</h3><p class="t">Dark chocolate, toast, a little smoke. Our house espresso, tuned for milk.</p><p class="m mono">Full City</p><p class="p num">$18 / 12&nbsp;oz</p></div>
+  </section>
+
+  <section class="sec" id="subscribe" aria-labelledby="sub-h">
+    <p class="big num" aria-hidden="true">10%</p>
+    <div class="body"><h2 id="sub-h" style="margin-bottom:20px">Never run out on a Wednesday.</h2><p>Pick how often, how many bags and how dark. Ten percent off every bag. Skip a week by email, cancel by email, and nobody will call.</p></div>
+  </section>
+
+  <section class="sec" id="wholesale" aria-labelledby="ws-h">
+    <h2 id="ws-h">Coffee for the café across town.</h2>
+    <p class="body">From 25&nbsp;kg a month we put a two-group espresso machine and a grinder on your counter and keep it running. If a gasket goes at 7:40 on a Saturday, we drive over.</p>
+  </section>
+
+  <section class="sec" id="visit" aria-labelledby="v-h">
+    <h2 id="v-h">Come smell Thursday.</h2>
+    <div class="hours"><p class="mono" style="margin-bottom:12px;color:var(--muted)">412 Rail Yard Road, Duluth</p>
+      <dl class="num"><dt>Mon, Tue</dt><dd>Closed</dd><dt>Wed, Thu</dt><dd>7:00&ndash;15:00</dd><dt>Fri</dt><dd>7:00&ndash;17:00</dd><dt>Sat</dt><dd>8:00&ndash;17:00</dd><dt>Sun</dt><dd>8:00&ndash;13:00</dd></dl></div>
+  </section>
+</main>
+<footer><span class="mono">Roasted Thursday. Shipped Friday.</span><span class="mono">hello@cinderhill.example &middot; +1 218 555 0142</span></footer>
+
+<script src="/faqbot.js" defer data-endpoint="/" data-brand="Cinder Hill" data-suggest="How long does shipping take?|How do I skip a delivery?|What is the minimum for wholesale?|Do you ship to Canada?"></script>
+</body>
+</html>

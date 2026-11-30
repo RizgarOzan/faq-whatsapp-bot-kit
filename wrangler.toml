@@ -1,0 +1,23 @@
+name = "faq-bot"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+
+# Turns kb/*.md into src/kb-data.js before every deploy / wrangler dev.
+[build]
+command = "node scripts/build-kb.mjs"
+watch_dir = "kb"
+
+# Serves widget/faqbot.js (and anything else in widget/) as static files from the same Worker.
+# Your site then loads https://faq-bot.<your-subdomain>.workers.dev/faqbot.js
+[assets]
+directory = "./widget"
+
+# Non-secret settings. Secrets (LLM_API_KEY, WHATSAPP_*) go in with: wrangler secret put NAME
+[vars]
+BRAND = "Cinder Hill"
+LLM_BASE_URL = "https://api.openai.com/v1"
+LLM_MODEL = "gpt-4o-mini"
+ALLOWED_ORIGINS = "https://www.example.com"
+HANDOFF_EMAIL = "hello@cinderhill.example"
+HANDOFF_WHATSAPP = "12185550142"
+HANDOFF_FORM_URL = "https://www.example.com/contact"

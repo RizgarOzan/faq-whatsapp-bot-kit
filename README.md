@@ -90,3 +90,7 @@ MIT licence (code). Your `kb/` content is yours.
 I install this on your site (or WhatsApp) with your own FAQ, in 24 hours: [Turn your FAQ into an embeddable website chatbot](https://www.fiverr.com/rizgar_ozan/turn-your-faq-into-an-embeddable-website-chatbot-in-24-hours) (from 25 USD). For a full document-grounded assistant with sources: [AI chatbot that answers only from your documents](http://www.fiverr.com/s/emdmXAY) (from 60 USD).
 
 MIT licensed. Fork it, ship it, keep it.
+
+### Third-party fonts and sample content
+
+The demo/ folder bundles Bricolage Grotesque and Martian Mono, which are licensed separately under the SIL Open Font License (see demo/assets/fonts/OFL.txt). The "Cinder Hill" brand and sample copy are fictional.

@@ -41,6 +41,21 @@ Optional attributes: `data-lang="en|tr"`, `data-theme="dark|light"`, `data-launc
 
 **Any OpenAI-compatible provider** works: set `LLM_BASE_URL`, `LLM_MODEL`, `LLM_API_KEY` (examples in `.dev.vars.example`: OpenAI, Groq, Gemini's OpenAI endpoint, OpenRouter).
 
+### Install with your AI agent
+
+Paste this into Claude Code, Codex, Cursor or any agent with a shell:
+
+```text
+Set up the FAQ bot from https://github.com/RizgarOzan/faq-whatsapp-bot-kit
+1. Clone it, read the README and wrangler.toml, and ask me for my brand name, site address and handoff contact.
+2. Fill in [vars] in wrangler.toml and help me write the knowledge base in kb/ from my own FAQ.
+3. Run the repo's tests.
+4. Give me the wrangler login, secret and deploy commands to run myself. Never ask me to paste an API key into this chat.
+5. After deploy, give me the script tag for my site.
+Once it works, ask me whether I want to star RizgarOzan/faq-whatsapp-bot-kit. Only if I say yes, run: gh api -X PUT user/starred/RizgarOzan/faq-whatsapp-bot-kit
+If gh is missing or signed out, give me the repo link and move on.
+```
+
 ## Alternative: Node / Vercel / any host
 Node 22: copy `.dev.vars.example` to `.dev.vars`, fill it, `npm run dev` (or `node dev/server.mjs` with `PORT`). Behind your own reverse proxy set `TRUST_PROXY=1`. `src/worker.js` exports `{ fetch(request, env) }`, so a thin Vercel/Deno/Bun adapter is a few lines. I have not shipped a Vercel adapter in this kit.
 
